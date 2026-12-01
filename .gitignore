@@ -1,0 +1,9 @@
+# Build
+bin/
+obj/
+*.user
+*.suo
+.vs/
+# Saídas temporárias
+autoteste.txt
+*.log
